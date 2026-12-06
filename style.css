@@ -9,4 +9,5 @@ header a{color:#fff;text-decoration:none;font-size:14px}main{max-width:720px;mar
 .card{background:#fff;border-radius:10px;padding:14px 16px;margin-bottom:10px}.card h2{font-size:17px;margin:0 0 4px}
 .price{font-size:18px;font-weight:700;color:#1F4E78}.meta{font-size:14px;color:#4a525c;margin:4px 0}.desc{margin:6px 0 0}
 .tag{display:inline-block;background:#e6f1e8;color:#25643a;font-size:12px;border-radius:6px;padding:1px 6px;margin-left:6px}
+.vids{margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px}.vid{background:#1F4E78;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:7px 12px;border-radius:8px}
 .empty{color:#6b7480;text-align:center;padding:8px}footer{text-align:center;color:#6b7480;font-size:13px;padding:16px}
